@@ -1,0 +1,19 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+    
+
+}
+.nav-bar .logo {
+    width: 80px;       /* fixed width */
+    /* max-width: 10%;  */
+    height: auto;      /* maintain aspect ratio */
+}
+
+.nav-bar .profile {
+    width: 40px;
+    height: 40px;      /* ensure profile image is square */
+    border-radius: 50%; /* make it round */
+}
